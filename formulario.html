@@ -367,7 +367,7 @@
 
     const fecha = new Date(diaInput.value + 'T00:00:00');
     const dow = fecha.getDay();
-    const franjasDelDia = HORARIOS_POR_DIA[dow] || [];
+    const franjasDelDia = HORARIOS_ESPECIALES_POR_FECHA[diaInput.value] || HORARIOS_POR_DIA[dow] || [];
     if (franjasDelDia.length === 0) {
       horarioPick.innerHTML = '<span class="time-empty">Cerrado ese día</span>';
       return;
